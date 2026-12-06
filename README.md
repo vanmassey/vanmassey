@@ -35,6 +35,7 @@ I build small tools for finding, following and using information. My projects ra
 
 ### Recent experiments
 
+- [sling](https://github.com/vanmassey/sling) moves files across a local network and tiny payloads over offline QR.
 - [native-controls-garden](https://github.com/vanmassey/native-controls-garden) is a no-JavaScript field guide to native HTML controls.
 - [chaptercheck](https://github.com/vanmassey/chaptercheck) validates and formats audio and video chapter timestamps.
 
