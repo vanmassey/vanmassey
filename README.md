@@ -21,7 +21,7 @@ I build small tools for finding, following and using information. My projects ra
 
 ### Recent experiments
 
-- [Native Controls Garden](https://github.com/vanmassey/native-controls-garden) is a no-JavaScript field guide to native HTML controls.
-- [ChapterCheck](https://github.com/vanmassey/chaptercheck) validates and formats audio and video chapter timestamps.
+- [native-controls-garden](https://github.com/vanmassey/native-controls-garden) is a no-JavaScript field guide to native HTML controls.
+- [chaptercheck](https://github.com/vanmassey/chaptercheck) validates and formats audio and video chapter timestamps.
 
-I like projects with one clear idea, an easy-to-scan README and automated tests.
+I like projects with one clear idea, an easy-to-scan README, and automated tests.
