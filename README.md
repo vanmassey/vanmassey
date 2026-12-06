@@ -2,6 +2,20 @@
 
 I build small tools for finding, following and using information. My projects range from data utilities and web experiments to developer tools.
 
+### On the blog
+<!-- latest-blog-start -->
+- [Small projects need a small promise](https://vanmassey.github.io/notes/blog/small-projects-small-promise.html) — 2026-12-06
+<!-- latest-blog-end -->
+[All blog posts](https://vanmassey.github.io/notes/blog/) · [Atom feed](https://vanmassey.github.io/notes/blog.xml)
+
+### TIL
+<!-- latest-til-start -->
+- [Use RbConfig.ruby to test a Ruby command](https://vanmassey.github.io/notes/til/rbconfig-ruby-cli-tests.html) — 2026-12-06
+- [Open a native HTML popover without JavaScript](https://vanmassey.github.io/notes/til/native-html-popover.html) — 2026-12-06
+- [Use details and summary for a disclosure](https://vanmassey.github.io/notes/til/details-summary-disclosure.html) — 2026-12-06
+<!-- latest-til-end -->
+[All TILs](https://vanmassey.github.io/notes/til/) · [Atom feed](https://vanmassey.github.io/notes/til.xml)
+
 ### Data and publishing
 
 - [folder-to-sqlite](https://github.com/vanmassey/folder-to-sqlite) indexes text-heavy folders into a searchable local SQLite database.
