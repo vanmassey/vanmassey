@@ -10,9 +10,9 @@ I build small tools for finding, following and using information. My projects ra
 
 ### TIL
 <!-- latest-til-start -->
+- [Skip a symlink test when link creation is unavailable](https://vanmassey.github.io/notes/til/skip-unavailable-symlink-test.html) — 2026-12-06
 - [Use RbConfig.ruby to test a Ruby command](https://vanmassey.github.io/notes/til/rbconfig-ruby-cli-tests.html) — 2026-12-06
 - [Open a native HTML popover without JavaScript](https://vanmassey.github.io/notes/til/native-html-popover.html) — 2026-12-06
-- [Use details and summary for a disclosure](https://vanmassey.github.io/notes/til/details-summary-disclosure.html) — 2026-12-06
 <!-- latest-til-end -->
 [All TILs](https://vanmassey.github.io/notes/til/) · [Atom feed](https://vanmassey.github.io/notes/til.xml)
 
