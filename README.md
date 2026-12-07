@@ -32,11 +32,14 @@ I build small tools for finding, following and using information. My projects ra
 
 - [agent-skill-ci](https://github.com/vanmassey/agent-skill-ci) checks agent skills for metadata and risky instruction patterns.
 - [repo-readiness](https://github.com/vanmassey/repo-readiness) checks for useful README guidance, tests and GitHub Actions.
+- [jarfootprint](https://github.com/vanmassey/jarfootprint) shows which files take up space inside a Java archive.
 
 ### Recent experiments
 
 - [sling](https://github.com/vanmassey/sling) moves files across a local network and tiny payloads over offline QR.
 - [native-controls-garden](https://github.com/vanmassey/native-controls-garden) is a no-JavaScript field guide to native HTML controls.
 - [chaptercheck](https://github.com/vanmassey/chaptercheck) validates and formats audio and video chapter timestamps.
+- [tracepeek](https://github.com/vanmassey/tracepeek) finds long pauses in Chrome traces ([live tool](https://vanmassey.github.io/tracepeek/)).
+- [tools](https://github.com/vanmassey/tools) is a growing shelf of small, standalone browser utilities ([open the collection](https://vanmassey.github.io/tools/)).
 
 I like projects with one clear idea, an easy-to-scan README, and automated tests.
