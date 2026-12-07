@@ -20,6 +20,7 @@ I build small tools for finding, following and using information. My projects ra
 
 - [folder-to-sqlite](https://github.com/vanmassey/folder-to-sqlite) indexes text-heavy folders into a searchable local SQLite database.
 - [hn-digest](https://github.com/vanmassey/hn-digest) turns Hacker News into a scheduled digest, archive, static site and Atom feed.
+- [mvx-genesis](https://github.com/vanmassey/mvx-genesis) runs a deterministic synthetic economy and market simulation, with a quant strategy arena and replay workbench. [Open the live terminal](https://vanmassey.github.io/mvx-genesis/).
 
 [Read the latest digest](https://vanmassey.github.io/hn-digest/)
 
